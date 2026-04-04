@@ -1,0 +1,53 @@
+project_path: "C:/Users/Caro/Documents/Github/SNFsim/"
+device: "cuda"
+data_paths:
+  synthetic: "data/synthetic/synthetic_data_sdv.csv"
+  raw_data:
+    biodata: "data/raw_datasets/biodata.csv"
+    incoming_patients: "data/raw_datasets/incoming_patients.csv"
+    readmission_data: "data/raw_datasets/readmission_model_training.csv"
+models:
+  rehospitalization: "models/rehospitalization_hybrid_model.pkl"
+  rehospitalization_hybrid: "models/rehospitalization_hybrid_model.pkl"
+  rehospitalization_encoders: "models/Z0100A_category_encoders.pkl"
+
+simulator:
+  max_beds: 100
+  initial_cna_hours: [0, 0, 0]
+  referral_rate: 5.0
+  expected_care: 2.8
+  rehospitalization_threshold: 0.4
+  rehospitalization_randomness_sigma: 0.02
+  rehospitalization_removal_prob: 1.0
+  full_time:
+    total: 35
+    cost_per_hour: 25
+    hours_per_shift: 8
+  prn:
+    total: 10
+    cost_per_hour: 35
+    hours_per_shift: 8
+  agency:
+    total: 15
+    cost_per_hour: 50
+    hours_per_shift: 8
+
+wages:
+  set_wages_based_on_state: true   # if true, ignore simulator.*.cost_per_hour value and instead use data/wage_rates.yaml value
+  state: "New York"
+
+environment:
+  max_episode_steps: 30
+  default_scalarization_weights: [1.0, 1.0, 1.0, 1.0]
+  occupancy_target: [0.75, 0.90]
+  reimbursement_expected_multiplier: 0.5
+  reimbursement_target_multiplier: 0.85
+  nursing_hours_target: [2.5, 3.5]
+  rehospitalization_penalty_ramp_days: 30
+  auto_reset_on_terminate: false
+  auto_reset_on_truncate: false
+
+render:
+  render_visualize: true
+  render_console: true
+  render_frequency: 1

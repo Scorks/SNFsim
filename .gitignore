@@ -1,0 +1,19 @@
+# private files
+/models/rehospitalization_hybrid_model.pkl
+/src/env/hybrid_risk_model.py
+
+# python ignores
+__pycache__/
+*.py[cod]
+*.so
+
+# venvs / IDE
+.venv/
+venv/
+.env
+.vscode/
+.idea/
+
+# outputs
+*.db
+.DS_Store

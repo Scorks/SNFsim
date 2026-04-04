@@ -1,0 +1,200 @@
+Alabama:
+  full_time: 15.04
+  prn: 18.05
+  agency: 20.30
+Alaska:
+  full_time: 22.63
+  prn: 27.16
+  agency: 30.55
+Arizona:
+  full_time: 19.69
+  prn: 23.63
+  agency: 26.58
+Arkansas:
+  full_time: 15.41
+  prn: 18.49
+  agency: 20.80
+California:
+  full_time: 22.63
+  prn: 27.16
+  agency: 30.55
+Colorado:
+  full_time: 20.95
+  prn: 25.14
+  agency: 28.28
+Connecticut:
+  full_time: 20.70
+  prn: 24.84
+  agency: 27.95
+Delaware:
+  full_time: 18.57
+  prn: 22.28
+  agency: 25.07
+Florida:
+  full_time: 17.67
+  prn: 21.20
+  agency: 23.85
+Georgia:
+  full_time: 16.77
+  prn: 20.12
+  agency: 22.64
+Hawaii:
+  full_time: 21.63
+  prn: 25.96
+  agency: 29.20
+Idaho:
+  full_time: 17.92
+  prn: 21.50
+  agency: 24.19
+Illinois:
+  full_time: 19.87
+  prn: 23.84
+  agency: 26.82
+Indiana:
+  full_time: 18.10
+  prn: 21.72
+  agency: 24.44
+Iowa:
+  full_time: 18.45
+  prn: 22.14
+  agency: 24.91
+Kansas:
+  full_time: 17.32
+  prn: 20.78
+  agency: 23.38
+Kentucky:
+  full_time: 17.30
+  prn: 20.76
+  agency: 23.36
+Louisiana:
+  full_time: 14.63
+  prn: 17.56
+  agency: 19.75
+Maine:
+  full_time: 20.65
+  prn: 24.78
+  agency: 27.88
+Maryland:
+  full_time: 19.60
+  prn: 23.52
+  agency: 26.46
+Massachusetts:
+  full_time: 21.22
+  prn: 25.46
+  agency: 28.65
+Michigan:
+  full_time: 18.71
+  prn: 22.45
+  agency: 25.26
+Minnesota:
+  full_time: 19.40
+  prn: 23.28
+  agency: 26.19
+Mississippi:
+  full_time: 12.35
+  prn: 14.82
+  agency: 16.67
+Missouri:
+  full_time: 15.07
+  prn: 18.08
+  agency: 20.34
+Montana:
+  full_time: 16.83
+  prn: 20.20
+  agency: 22.72
+Nebraska:
+  full_time: 17.00
+  prn: 20.40
+  agency: 22.95
+Nevada:
+  full_time: 19.89
+  prn: 23.87
+  agency: 26.85
+New Hampshire:
+  full_time: 20.36
+  prn: 24.43
+  agency: 27.49
+New Jersey:
+  full_time: 19.02
+  prn: 22.82
+  agency: 25.68
+New Mexico:
+  full_time: 16.20
+  prn: 19.44
+  agency: 21.87
+New York:
+  full_time: 19.56
+  prn: 23.47
+  agency: 26.41
+North Carolina:
+  full_time: 16.24
+  prn: 19.49
+  agency: 21.92
+North Dakota:
+  full_time: 18.33
+  prn: 22.00
+  agency: 24.75
+Ohio:
+  full_time: 16.05
+  prn: 19.26
+  agency: 21.67
+Oklahoma:
+  full_time: 13.39
+  prn: 16.07
+  agency: 18.08
+Oregon:
+  full_time: 18.67
+  prn: 22.40
+  agency: 25.20
+Pennsylvania:
+  full_time: 17.23
+  prn: 20.68
+  agency: 23.26
+Rhode Island:
+  full_time: 19.39
+  prn: 23.27
+  agency: 26.18
+South Carolina:
+  full_time: 15.47
+  prn: 18.56
+  agency: 20.88
+South Dakota:
+  full_time: 14.90
+  prn: 17.88
+  agency: 20.12
+Tennessee:
+  full_time: 15.56
+  prn: 18.67
+  agency: 21.01
+Texas:
+  full_time: 16.94
+  prn: 20.33
+  agency: 22.87
+Utah:
+  full_time: 16.12
+  prn: 19.34
+  agency: 21.76
+Vermont:
+  full_time: 18.60
+  prn: 22.32
+  agency: 25.11
+Virginia:
+  full_time: 17.10
+  prn: 20.52
+  agency: 23.09
+Washington:
+  full_time: 20.80
+  prn: 24.96
+  agency: 28.08
+West Virginia:
+  full_time: 14.22
+  prn: 17.06
+  agency: 19.20
+Wisconsin:
+  full_time: 17.58
+  prn: 21.10
+  agency: 23.73
+Wyoming:
+  full_time: 17.38
+  prn: 20.86
+  agency: 23.46
