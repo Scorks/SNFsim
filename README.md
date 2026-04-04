@@ -1,5 +1,4 @@
 <div style="display:flex;align-items:center;">
-  <h1 style="margin:0 16px 0 0;">SNFsim</h1>
   <img src="assets/snfsim_logo_readme.png" alt="SNFsim logo" style="height:256px;">
 </div>
 
