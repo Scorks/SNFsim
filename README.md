@@ -25,6 +25,8 @@ Rendering in the **snf_v0** Gymnasium environment is available, controlled by re
   <img src="assets/sample_visualization.png" alt="Sample visualization of SNFsim render" style="max-width:50%;height:auto;border:1px solid #ddd;padding:4px;background:#fff;">
 </p>
 
+On a broad scope, the functionality of SNFsim can be visualized at [assets/simulator_flow_of_operations.png](assets/simulator_flow_of_operations.png).
+
 Prior to running, create and activate a venv:
 ```powershell
 python -m venv .venv
