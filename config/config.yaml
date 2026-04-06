@@ -1,4 +1,4 @@
-project_path: "C:/Users/Caro/Documents/Github/SNFsim/"
+project_path: "PATH_TO_PROJECT"
 device: "cuda"
 data_paths:
   synthetic: "data/synthetic/synthetic_data_sdv.csv"
@@ -7,7 +7,7 @@ data_paths:
     incoming_patients: "data/raw_datasets/incoming_patients.csv"
     readmission_data: "data/raw_datasets/readmission_model_training.csv"
 models:
-  rehospitalization: "models/rehospitalization_hybrid_model.pkl"
+  rehospitalization: "models/rehospitalization_model.pkl"
   rehospitalization_hybrid: "models/rehospitalization_hybrid_model.pkl"
   rehospitalization_encoders: "models/Z0100A_category_encoders.pkl"
 
